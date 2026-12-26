@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <b>Full Stack Developer | AIML Enthusiast</b>
+  <b>Software Developer | Backend Engineering & Applied AI</b>
 </p>
 
 <p align="center">
