@@ -29,7 +29,7 @@
   <tr>
     <td valign="top" width="420">
       <b>Languages</b><br><br>
-      <img src="https://skillicons.dev/icons?i=java,python,cpp,js" /><br><br>
+      <img src="https://skillicons.dev/icons?i=java,python,cpp,js,c" /><br><br>
       <img src="https://skills.syvixor.com/api/icons?i=html,css,sql" />
     </td>
     <td valign="top" width="420">
