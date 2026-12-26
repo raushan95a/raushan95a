@@ -23,17 +23,17 @@
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/raushan95a) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its_raushan._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raushan95a) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Raushan95a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:raushankr95a@gmail.com) 
 
-##💻 Technical Skills
+## 💻 Technical Skills:
 
-<table align="center">
+<table>
   <tr>
-    <td align="center" width="310">
-      <h3>Languages</h3>
+    <td valign="top" width="420">
+      <b>Languages</b><br><br>
       <img src="https://skillicons.dev/icons?i=java,python,cpp,js" /><br><br>
       <img src="https://skills.syvixor.com/api/icons?i=html,css,sql" />
     </td>
-    <td align="center" width="310">
-      <h3>Frameworks and Libraries</h3>
+    <td valign="top" width="420">
+      <b>Frameworks and Libraries</b><br><br>
       <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi" /><br><br>
       <img src="https://skills.syvixor.com/api/icons?i=langchain" title="LangChain" />
       &nbsp;
@@ -41,26 +41,25 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="310">
-      <h3>Machine Learning</h3>
+    <td valign="top" width="420">
+      <b>Machine Learning</b><br><br>
       <img src="https://skills.syvixor.com/api/icons?i=numpy,pandas,scikitlearn,yolo" />
     </td>
-    <td align="center" width="310">
-      <h3>Databases</h3>
+    <td valign="top" width="420">
+      <b>Databases</b><br><br>
       <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="310">
-      <h3>Developer Tools</h3>
+    <td valign="top" width="420">
+      <b>Developer Tools</b><br><br>
       <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" /><br><br>
       <img src="https://skills.syvixor.com/api/icons?i=npm,jupyter" />
     </td>
-    <td align="center" width="310">
-      <h3>Core Competencies</h3>
-      <code>Data Structures</code> <code>Algorithms</code><br><br>
-      <code>OOP</code> <code>REST APIs</code><br><br>
-      <code>Computer Vision</code> <code>RAG</code>
+    <td valign="top" width="420">
+      <b>Core Competencies</b><br><br>
+      <code>Data Structures</code> <code>Algorithms</code> <code>OOP</code><br><br>
+      <code>REST APIs</code> <code>Computer Vision</code> <code>RAG</code>
     </td>
   </tr>
 </table>
